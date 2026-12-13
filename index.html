@@ -1,0 +1,2562 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ÁO DÀI VIỆT NAM – NÉT ĐẸP TRUYỀN THỐNG, SỨC SỐNG VƯỢT THỜI GIAN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --crimson: #6e121b;
+      --crimson-deep: #45090f;
+      --crimson-bright: #961b28;
+      --cream: #f8f1e5;
+      --ivory: #fffdf9;
+      --gold: #c99b49;
+      --gold-light: #e5c37e;
+      --bronze: #8c6223;
+      --ink: #241315;
+      --muted: #675255;
+      --glass-bg: rgba(255, 253, 249, 0.78);
+      --glass-dark: rgba(46, 8, 13, 0.72);
+      --glass-border: rgba(201, 155, 73, 0.35);
+      --shadow: 0 18px 45px rgba(42, 7, 11, 0.14);
+      --shadow-lg: 0 28px 70px rgba(36, 6, 10, 0.24);
+      --radius: 20px;
+      --radius-sm: 12px;
+      --transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--cream);
+      color: var(--ink);
+      line-height: 1.65;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(201, 155, 73, 0.14) 0%, transparent 38%),
+        radial-gradient(circle at 88% 18%, rgba(110, 18, 27, 0.08) 0%, transparent 42%),
+        radial-gradient(circle at 50% 85%, rgba(201, 155, 73, 0.12) 0%, transparent 45%);
+    }
+
+    h1, h2, h3, h4, .font-serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    /* Subtle traditional border pattern */
+    .pattern-band {
+      height: 8px;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--crimson) 0px,
+        var(--crimson) 18px,
+        var(--gold) 18px,
+        var(--gold) 24px,
+        var(--bronze) 24px,
+        var(--bronze) 30px,
+        var(--cream) 30px,
+        var(--cream) 36px
+      );
+    }
+
+    /* Navigation */
+    header.topbar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      backdrop-filter: blur(18px) saturate(140%);
+      -webkit-backdrop-filter: blur(18px) saturate(140%);
+      background: rgba(255, 253, 249, 0.85);
+      border-bottom: 1px solid var(--glass-border);
+      transition: var(--transition);
+    }
+
+    .nav-wrap {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 0.75rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--crimson-deep);
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--crimson-deep), var(--crimson-bright));
+      border: 1.5px solid var(--gold);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(110, 18, 27, 0.25);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--crimson-deep);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--bronze);
+      font-weight: 600;
+    }
+
+    nav.desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    nav.desktop-nav a {
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 0.5rem 0.85rem;
+      border-radius: 999px;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    nav.desktop-nav a:hover,
+    nav.desktop-nav a.active {
+      background: var(--crimson);
+      color: var(--ivory);
+    }
+
+    nav.desktop-nav a.cta-nav {
+      background: linear-gradient(135deg, var(--gold), var(--bronze));
+      color: #fff;
+      box-shadow: 0 6px 16px rgba(140, 98, 35, 0.28);
+    }
+
+    nav.desktop-nav a.cta-nav:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: var(--ivory);
+      border: 1px solid var(--glass-border);
+      color: var(--crimson-deep);
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      font-size: 1.25rem;
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      display: none;
+      flex-direction: column;
+      padding: 0.75rem 1.5rem 1.25rem;
+      background: var(--ivory);
+      border-bottom: 1px solid var(--glass-border);
+      gap: 0.35rem;
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer a {
+      text-decoration: none;
+      color: var(--ink);
+      padding: 0.65rem 0.9rem;
+      border-radius: 10px;
+      font-weight: 600;
+    }
+
+    .mobile-drawer a:hover {
+      background: rgba(110, 18, 27, 0.08);
+      color: var(--crimson);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 82vh;
+      display: flex;
+      align-items: center;
+      padding: 4rem 1.5rem;
+      overflow: hidden;
+      background: linear-gradient(125deg, #3a060c 0%, #6e121b 48%, #3c230c 100%);
+      color: var(--ivory);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(229, 195, 126, 0.16) 1px, transparent 1px);
+      background-size: 28px 28px;
+      opacity: 0.55;
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 1340px;
+      margin: 0 auto;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 1rem;
+      border-radius: 999px;
+      background: rgba(229, 195, 126, 0.16);
+      border: 1px solid rgba(229, 195, 126, 0.45);
+      color: var(--gold-light);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 1.15rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.6rem, 5.2vw, 4.4rem);
+      line-height: 1.06;
+      color: var(--ivory);
+      margin-bottom: 1.1rem;
+      text-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero h1 span.accent {
+      color: var(--gold-light);
+      display: block;
+    }
+
+    .hero-slogan {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: clamp(1.15rem, 2vw, 1.5rem);
+      color: var(--gold-light);
+      margin-bottom: 1.1rem;
+    }
+
+    .hero p.lead {
+      font-size: 1.02rem;
+      color: rgba(255, 253, 249, 0.9);
+      max-width: 60ch;
+      margin-bottom: 2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      padding: 0.85rem 1.55rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      font-family: inherit;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold) 55%, var(--bronze));
+      color: #240b0e;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.28);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(201, 155, 73, 0.4);
+    }
+
+    .btn-glass {
+      background: rgba(255, 253, 249, 0.14);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(229, 195, 126, 0.45);
+      color: var(--ivory);
+    }
+
+    .btn-glass:hover {
+      background: rgba(255, 253, 249, 0.24);
+      transform: translateY(-2px);
+    }
+
+    .btn-crimson {
+      background: linear-gradient(135deg, var(--crimson-bright), var(--crimson-deep));
+      color: var(--ivory);
+      box-shadow: 0 10px 22px rgba(110, 18, 27, 0.25);
+    }
+
+    .btn-crimson:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid var(--crimson);
+      color: var(--crimson);
+    }
+
+    .btn-outline:hover {
+      background: var(--crimson);
+      color: var(--ivory);
+    }
+
+    .btn-danger {
+      background: rgba(166, 23, 38, 0.1);
+      border: 1px solid rgba(166, 23, 38, 0.35);
+      color: #9e1120;
+    }
+
+    .btn-danger:hover {
+      background: #9e1120;
+      color: #fff;
+    }
+
+    .btn-sm {
+      padding: 0.48rem 0.9rem;
+      font-size: 0.82rem;
+      border-radius: 10px;
+    }
+
+    .hero-visual {
+      position: relative;
+      border-radius: 26px;
+      padding: 1rem;
+      background: rgba(255, 253, 249, 0.1);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(229, 195, 126, 0.4);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-frame {
+      border-radius: 18px;
+      overflow: hidden;
+      aspect-ratio: 4 / 4.3;
+      background: #2b060a;
+      position: relative;
+    }
+
+    .hero-frame svg, .hero-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-caption-card {
+      margin-top: 0.85rem;
+      padding: 0.85rem 1rem;
+      border-radius: 14px;
+      background: rgba(34, 6, 10, 0.72);
+      border: 1px solid rgba(229, 195, 126, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .hero-caption-card strong {
+      color: var(--gold-light);
+      font-size: 0.92rem;
+      display: block;
+    }
+
+    .hero-caption-card span {
+      font-size: 0.8rem;
+      color: rgba(255, 253, 249, 0.8);
+    }
+
+    /* Sections */
+    section.exhibit-section {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 2.8rem;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--bronze);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2.1rem, 3.8vw, 3.1rem);
+      color: var(--crimson-deep);
+      line-height: 1.12;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    /* Glass Card */
+    .glass-card {
+      background: var(--glass-bg);
+      backdrop-filter: blur(16px) saturate(135%);
+      -webkit-backdrop-filter: blur(16px) saturate(135%);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+    }
+
+    .glass-card:hover {
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(201, 155, 73, 0.6);
+    }
+
+    /* 6 Historical Eras */
+    .era-nav-pills {
+      display: flex;
+      gap: 0.6rem;
+      overflow-x: auto;
+      padding-bottom: 0.65rem;
+      margin-bottom: 2rem;
+      scrollbar-width: thin;
+    }
+
+    .era-pill {
+      flex: 0 0 auto;
+      padding: 0.65rem 1.15rem;
+      border-radius: 999px;
+      background: var(--ivory);
+      border: 1px solid rgba(110, 18, 27, 0.16);
+      color: var(--crimson-deep);
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .era-pill:hover,
+    .era-pill.active {
+      background: linear-gradient(135deg, var(--crimson), var(--crimson-deep));
+      color: var(--gold-light);
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .era-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.75rem;
+    }
+
+    .era-card {
+      padding: 1.65rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .era-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      border-bottom: 1px solid rgba(201, 155, 73, 0.28);
+      padding-bottom: 0.9rem;
+    }
+
+    .era-index {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--bronze);
+      background: rgba(201, 155, 73, 0.16);
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .era-card h3 {
+      font-size: 1.7rem;
+      color: var(--crimson-deep);
+      line-height: 1.15;
+    }
+
+    .era-period {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--bronze);
+    }
+
+    .era-desc {
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+
+    .era-media-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.9rem;
+    }
+
+    .media-slot {
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      background: #26070b;
+      border: 1px solid rgba(201, 155, 73, 0.35);
+      position: relative;
+      min-height: 185px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .media-slot-label {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      z-index: 3;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.22rem 0.55rem;
+      border-radius: 6px;
+      background: rgba(28, 5, 8, 0.78);
+      color: var(--gold-light);
+      backdrop-filter: blur(6px);
+    }
+
+    .media-slot img,
+    .media-slot svg {
+      width: 100%;
+      height: 185px;
+      object-fit: cover;
+      display: block;
+      cursor: pointer;
+    }
+
+    .media-slot video {
+      width: 100%;
+      height: 185px;
+      object-fit: cover;
+      display: block;
+      background: #140305;
+    }
+
+    .era-extra-count {
+      font-size: 0.82rem;
+      color: var(--bronze);
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    /* Upload & Management Section */
+    .upload-studio {
+      padding: 2.2rem;
+    }
+
+    .guide-banner {
+      background: linear-gradient(135deg, rgba(110, 18, 27, 0.06), rgba(201, 155, 73, 0.14));
+      border: 1px solid rgba(201, 155, 73, 0.45);
+      border-radius: var(--radius-sm);
+      padding: 1.15rem 1.35rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .guide-banner h4 {
+      font-size: 1.25rem;
+      color: var(--crimson-deep);
+      margin-bottom: 0.4rem;
+    }
+
+    .guide-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.75rem;
+      margin-top: 0.6rem;
+      font-size: 0.86rem;
+      color: var(--ink);
+    }
+
+    .guide-steps div {
+      background: rgba(255, 253, 249, 0.8);
+      padding: 0.65rem 0.8rem;
+      border-radius: 10px;
+      border-left: 3px solid var(--gold);
+    }
+
+    .upload-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      align-items: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .dropzone {
+      border: 2px dashed rgba(140, 98, 35, 0.55);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      text-align: center;
+      background: rgba(255, 253, 249, 0.65);
+      margin-bottom: 1.5rem;
+      transition: var(--transition);
+    }
+
+    .dropzone.dragover {
+      background: rgba(201, 155, 73, 0.18);
+      border-color: var(--crimson);
+      transform: scale(1.005);
+    }
+
+    .dropzone p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 0.35rem;
+    }
+
+    .progress-box {
+      display: none;
+      margin-bottom: 1.5rem;
+      background: var(--ivory);
+      border: 1px solid var(--glass-border);
+      padding: 1rem 1.2rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .progress-box.active {
+      display: block;
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--crimson-deep);
+      margin-bottom: 0.5rem;
+    }
+
+    .progress-track {
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(110, 18, 27, 0.12);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--crimson), var(--gold));
+      transition: width 0.2s ease;
+      border-radius: 999px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--crimson-deep);
+    }
+
+    .field input[type="text"],
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 0.72rem 0.9rem;
+      border-radius: 10px;
+      border: 1px solid rgba(110, 18, 27, 0.22);
+      background: var(--ivory);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.92rem;
+      transition: var(--transition);
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(201, 155, 73, 0.22);
+    }
+
+    .staged-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0 1.5rem;
+    }
+
+    .staged-item {
+      background: var(--ivory);
+      border: 1px solid var(--glass-border);
+      border-radius: 14px;
+      padding: 0.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .staged-preview {
+      border-radius: 10px;
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+      background: #1b0508;
+    }
+
+    .staged-preview img,
+    .staged-preview video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .staged-name {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--crimson-deep);
+      word-break: break-word;
+    }
+
+    .staged-sub {
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    /* Saved Items Manager List */
+    .saved-manager {
+      margin-top: 2.2rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid rgba(201, 155, 73, 0.35);
+    }
+
+    .saved-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .saved-header h3 {
+      font-size: 1.75rem;
+      color: var(--crimson-deep);
+    }
+
+    .saved-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .saved-card {
+      background: var(--ivory);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 8px 24px rgba(42, 7, 11, 0.08);
+    }
+
+    .saved-thumb {
+      position: relative;
+      height: 170px;
+      background: #1e0508;
+      cursor: pointer;
+    }
+
+    .saved-thumb img,
+    .saved-thumb video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .badge-type {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(36, 6, 10, 0.82);
+      color: var(--gold-light);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+
+    .saved-body {
+      padding: 0.95rem 1rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      flex: 1;
+    }
+
+    .saved-era {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--bronze);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .saved-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.28rem;
+      color: var(--crimson-deep);
+      line-height: 1.2;
+    }
+
+    .saved-doc-name {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .saved-desc {
+      font-size: 0.85rem;
+      color: var(--ink);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .saved-actions {
+      margin-top: auto;
+      padding-top: 0.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    /* Galleries (Photos & Videos) */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: center;
+      margin-bottom: 2rem;
+    }
+
+    .filter-btn {
+      padding: 0.55rem 1.05rem;
+      border-radius: 999px;
+      border: 1px solid rgba(110, 18, 27, 0.22);
+      background: var(--ivory);
+      color: var(--crimson-deep);
+      font-weight: 600;
+      font-size: 0.84rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--crimson);
+      color: var(--ivory);
+      border-color: var(--crimson);
+    }
+
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 1.35rem;
+    }
+
+    .gallery-photo-card {
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--ivory);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .gallery-photo-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .gallery-photo-media {
+      aspect-ratio: 4 / 3;
+      background: #230609;
+      overflow: hidden;
+    }
+
+    .gallery-photo-media img,
+    .gallery-photo-media svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-photo-info {
+      padding: 0.95rem 1.1rem 1.1rem;
+    }
+
+    .gallery-photo-info .tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--bronze);
+      text-transform: uppercase;
+    }
+
+    .gallery-photo-info h4 {
+      font-size: 1.3rem;
+      color: var(--crimson-deep);
+      margin: 0.15rem 0 0.3rem;
+    }
+
+    .gallery-photo-info p {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .video-card {
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .video-stage {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      background: #140305;
+      border: 1px solid rgba(201, 155, 73, 0.35);
+    }
+
+    .video-stage video,
+    .video-stage svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .video-controls-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    /* Traditional Motifs Section */
+    .motifs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .motif-card {
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      cursor: pointer;
+    }
+
+    .motif-art {
+      height: 190px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, #3c070d, #67111a);
+      border: 1px solid rgba(201, 155, 73, 0.45);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+
+    .motif-art svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .motif-card h3 {
+      font-size: 1.55rem;
+      color: var(--crimson-deep);
+    }
+
+    .motif-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      background: rgba(18, 3, 6, 0.88);
+      backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-panel {
+      max-width: 960px;
+      width: 100%;
+      background: var(--ivory);
+      border: 1px solid var(--gold);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .lightbox-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.9rem 1.3rem;
+      background: var(--crimson-deep);
+      color: var(--ivory);
+    }
+
+    .lightbox-top h3 {
+      font-size: 1.4rem;
+      color: var(--gold-light);
+    }
+
+    .lightbox-close {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(229, 195, 126, 0.4);
+      color: #fff;
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      font-size: 1.15rem;
+      cursor: pointer;
+    }
+
+    .lightbox-media {
+      background: #140305;
+      display: grid;
+      place-items: center;
+      max-height: 64vh;
+      overflow: auto;
+    }
+
+    .lightbox-media img,
+    .lightbox-media svg {
+      max-width: 100%;
+      max-height: 62vh;
+      object-fit: contain;
+      display: block;
+    }
+
+    .lightbox-media video {
+      width: 100%;
+      max-height: 62vh;
+      background: #000;
+    }
+
+    .lightbox-foot {
+      padding: 1rem 1.35rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .lightbox-foot p {
+      font-size: 0.9rem;
+      color: var(--ink);
+      max-width: 68ch;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 1400;
+      background: var(--crimson-deep);
+      color: var(--ivory);
+      border: 1px solid var(--gold);
+      padding: 0.85rem 1.2rem;
+      border-radius: 14px;
+      box-shadow: var(--shadow-lg);
+      font-size: 0.9rem;
+      font-weight: 600;
+      transform: translateY(120%);
+      opacity: 0;
+      transition: var(--transition);
+      max-width: 380px;
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(140deg, #32050a, #5a0d15);
+      color: var(--ivory);
+      padding: 3rem 1.5rem 2rem;
+      margin-top: 3rem;
+      border-top: 2px solid var(--gold);
+    }
+
+    .footer-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .footer-inner h4 {
+      font-size: 1.55rem;
+      color: var(--gold-light);
+    }
+
+    .footer-inner p {
+      font-size: 0.88rem;
+      color: rgba(255, 253, 249, 0.82);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+      .era-grid {
+        grid-template-columns: 1fr;
+      }
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 820px) {
+      nav.desktop-nav {
+        display: none;
+      }
+      .menu-toggle {
+        display: grid;
+        place-items: center;
+      }
+      .era-media-split {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="pattern-band"></div>
+
+  <header class="topbar">
+    <div class="nav-wrap">
+      <a href="#trang-chu" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="26" height="26" fill="none">
+            <path d="M18 5C14.5 10.5 14.5 15 18 18C21.5 15 21.5 10.5 18 5Z" fill="#e5c37e"/>
+            <path d="M10 14C7.5 18.5 9.5 23 18 25C14.5 20.5 13 17 10 14Z" fill="#c99b49"/>
+            <path d="M26 14C28.5 18.5 26.5 23 18 25C21.5 20.5 23 17 26 14Z" fill="#c99b49"/>
+            <path d="M11 27C15.5 29.5 20.5 29.5 25 27" stroke="#fffdf9" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">ÁO DÀI VIỆT NAM</span>
+          <span class="brand-sub">Triển lãm di sản số</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="#trang-chu" class="active">Trang chủ</a>
+        <a href="#hanh-trinh">6 Giai đoạn</a>
+        <a href="#thu-vien-anh">Thư viện ảnh</a>
+        <a href="#thu-vien-video">Thư viện video</a>
+        <a href="#hoa-tiets">Họa tiết</a>
+        <a href="#quan-ly-tu-lieu" class="cta-nav">Quản lý tư liệu triển lãm</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#trang-chu">Trang chủ</a>
+      <a href="#hanh-trinh">Hành trình 6 giai đoạn</a>
+      <a href="#thu-vien-anh">Bộ sưu tập hình ảnh</a>
+      <a href="#thu-vien-video">Bộ sưu tập video</a>
+      <a href="#hoa-tiets">Họa tiết truyền thống</a>
+      <a href="#quan-ly-tu-lieu">Quản lý tư liệu triển lãm</a>
+    </div>
+  </header>
+
+  <!-- 1. TRANG CHỦ -->
+  <section id="trang-chu" class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">Bảo tàng triển lãm trực tuyến · Kỷ nguyên số</div>
+        <h1>DI SẢN ÁO DÀI VIỆT NAM<span class="accent">Trong Kỷ Nguyên Số</span></h1>
+        <div class="hero-slogan">“ÁO DÀI VIỆT NAM – NÉT ĐẸP TRUYỀN THỐNG, SỨC SỐNG VƯỢT THỜI GIAN”</div>
+        <p class="lead">
+          Khám phá hành trình chuyển mình của tà áo dài Việt Nam từ cổ phục giao lĩnh, áo tứ thân, áo ngũ thân đến dấu ấn Lemur – Lê Phổ, phom Raglan và áo dài hiện đại. Tích hợp kho lưu trữ tư liệu ảnh, video trực tiếp trên trình duyệt thông qua IndexedDB.
+        </p>
+        <div class="hero-actions">
+          <a href="#hanh-trinh" class="btn btn-gold">Khám phá triển lãm</a>
+          <a href="#quan-ly-tu-lieu" class="btn btn-glass">Tải ảnh &amp; video tư liệu</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-frame" id="heroArtFrame">
+          <svg viewBox="0 0 540 580" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minh họa nghệ thuật tà áo dài Việt Nam bên hoa sen và trống đồng">
+            <defs>
+              <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#4e0b13"/>
+                <stop offset="55%" stop-color="#7c1622"/>
+                <stop offset="100%" stop-color="#351d08"/>
+              </linearGradient>
+              <linearGradient id="silkGold" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f3d796"/>
+                <stop offset="50%" stop-color="#c99b49"/>
+                <stop offset="100%" stop-color="#7e5519"/>
+              </linearGradient>
+              <linearGradient id="gownRed" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#b82232"/>
+                <stop offset="60%" stop-color="#7a111c"/>
+                <stop offset="100%" stop-color="#43070d"/>
+              </linearGradient>
+            </defs>
+            <rect width="540" height="580" fill="url(#heroBg)"/>
+            <circle cx="270" cy="235" r="175" fill="none" stroke="url(#silkGold)" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.65"/>
+            <circle cx="270" cy="235" r="145" fill="none" stroke="url(#silkGold)" stroke-width="1" opacity="0.45"/>
+
+            <!-- Stylized Ao Dai silhouette -->
+            <path d="M238 95 Q270 112 302 95 L318 135 L356 260 L330 268 L305 182 L318 475 L273 475 L270 350 L267 475 L222 475 L235 182 L210 268 L184 260 L222 135 Z" fill="url(#gownRed)" stroke="url(#silkGold)" stroke-width="2.5"/>
+            <!-- Collar & front button line -->
+            <path d="M238 95 L252 125 L270 138 L255 475" fill="none" stroke="url(#silkGold)" stroke-width="2.2"/>
+            <path d="M238 95 Q270 110 302 95" fill="none" stroke="#fffdf9" stroke-width="3"/>
+            <!-- Trousers -->
+            <path d="M244 475 L236 555 L264 555 L269 475 Z" fill="#fffdf9" opacity="0.92"/>
+            <path d="M276 475 L281 555 L309 555 L301 475 Z" fill="#fffdf9" opacity="0.92"/>
+
+            <!-- Lotus motifs around base -->
+            <g transform="translate(270, 505)">
+              <ellipse cx="0" cy="-12" rx="11" ry="22" fill="#f6c7cf" stroke="#c99b49" stroke-width="1.5"/>
+              <ellipse cx="-18" cy="-6" rx="10" ry="19" transform="rotate(-28 -18 -6)" fill="#e898a8" stroke="#c99b49" stroke-width="1.5"/>
+              <ellipse cx="18" cy="-6" rx="10" ry="19" transform="rotate(28 18 -6)" fill="#e898a8" stroke="#c99b49" stroke-width="1.5"/>
+              <ellipse cx="-34" cy="2" rx="9" ry="15" transform="rotate(-52 -34 2)" fill="#d67286" stroke="#c99b49" stroke-width="1.5"/>
+              <ellipse cx="34" cy="2" rx="9" ry="15" transform="rotate(52 34 2)" fill="#d67286" stroke="#c99b49" stroke-width="1.5"/>
+              <path d="M-65 14 Q0 28 65 14" fill="none" stroke="url(#silkGold)" stroke-width="2.5" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+        <div class="hero-caption-card">
+          <div>
+            <strong>Tinh hoa lụa &amp; phom dáng Việt</strong>
+            <span>Lưu trữ tư liệu ảnh &amp; video thực tế trên IndexedDB</span>
+          </div>
+          <a href="#quan-ly-tu-lieu" class="btn btn-gold btn-sm">Quản lý</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. HÀNH TRÌNH LỊCH SỬ ÁO DÀI (6 GIAI ĐOẠN) -->
+  <section id="hanh-trinh" class="exhibit-section">
+    <div class="section-head">
+      <div class="section-tag">Dòng chảy lịch sử · 6 giai đoạn</div>
+      <h2>Hành Trình Lịch Sử Áo DÀI</h2>
+      <p>
+        Mỗi giai đoạn đều có khu vực trưng bày hình ảnh, video trình chiếu và lời giới thiệu. Khi bạn tải tư liệu mới tại mục <strong>Quản lý tư liệu triển lãm</strong> và chọn giai đoạn, nội dung sẽ tự động xuất hiện tại đây.
+      </p>
+    </div>
+
+    <div class="era-nav-pills" id="eraPills" role="tablist" aria-label="Lọc nhanh giai đoạn lịch sử"></div>
+    <div class="era-grid" id="eraGrid"></div>
+  </section>
+
+  <!-- 4. CHỨC NĂNG TẢI HÌNH ẢNH VÀ VIDEO LÊN WEBSITE (QUẢN LÝ TƯ LIỆU TRIỂN LÃM) -->
+  <section id="quan-ly-tu-lieu" class="exhibit-section">
+    <div class="section-head">
+      <div class="section-tag">Kho lưu trữ trình duyệt · IndexedDB</div>
+      <h2>Quản Lý Tư Liệu Triển Lãm</h2>
+      <p>
+        Tải nhiều hình ảnh (JPG, JPEG, PNG, WEBP) và video (MP4, WEBM) trực tiếp từ máy tính hoặc điện thoại, đặt tên tư liệu, tiêu đề, mô tả, chọn giai đoạn lịch sử và lưu bền vững trên trình duyệt.
+      </p>
+    </div>
+
+    <div class="glass-card upload-studio">
+      <div class="guide-banner">
+        <h4>Hướng dẫn quản lý tư liệu triển lãm</h4>
+        <div class="guide-steps">
+          <div><strong>1. Chọn tệp:</strong> Nhấn “TẢI HÌNH ẢNH LÊN” (JPG, JPEG, PNG, WEBP) hoặc “TẢI VIDEO LÊN” (MP4, WEBM) — có thể chọn nhiều tệp cùng lúc hoặc kéo thả vào khung.</div>
+          <div><strong>2. Điền thông tin:</strong> Nhập tên tư liệu, tiêu đề, mô tả và chọn đúng giai đoạn áo dài cho từng tư liệu xem trước.</div>
+          <div><strong>3. Lưu &amp; cập nhật:</strong> Nhấn “LƯU TƯ LIỆU” để ghi vào IndexedDB; tư liệu tự động xuất hiện ở 6 giai đoạn và bộ sưu tập.</div>
+          <div><strong>4. Thay thế / Xóa:</strong> Trong danh sách tư liệu đã lưu bên dưới, bạn có thể thay thế bằng tệp mới hoặc xóa tư liệu bất cứ lúc nào.</div>
+        </div>
+      </div>
+
+      <div class="upload-toolbar">
+        <button type="button" class="btn btn-crimson" id="btnPickImages">📷 TẢI HÌNH ẢNH LÊN</button>
+        <button type="button" class="btn btn-gold" id="btnPickVideos">🎬 TẢI VIDEO LÊN</button>
+        <input type="file" id="imageFileInput" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" multiple hidden />
+        <input type="file" id="videoFileInput" accept=".mp4,.webm,video/mp4,video/webm" multiple hidden />
+        <input type="file" id="replaceFileInput" accept=".jpg,.jpeg,.png,.webp,.mp4,.webm,image/jpeg,image/png,image/webp,video/mp4,video/webm" hidden />
+      </div>
+
+      <div class="dropzone" id="dropzone">
+        <strong>Kéo thả hình ảnh hoặc video vào đây</strong>
+        <p>Hỗ trợ chọn nhiều tệp cùng lúc · Ảnh: JPG, JPEG, PNG, WEBP · Video: MP4, WEBM</p>
+      </div>
+
+      <div class="progress-box" id="progressBox">
+        <div class="progress-meta">
+          <span id="progressLabel">Đang xử lý tệp...</span>
+          <span id="progressPercent">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="docCodeInput">Tên tư liệu (mã / tên hồ sơ)</label>
+          <input type="text" id="docCodeInput" placeholder="VD: TL-NGUTHAN-01 hoặc Áo dài cung đình" />
+        </div>
+        <div class="field">
+          <label for="docTitleInput">Tiêu đề hiển thị</label>
+          <input type="text" id="docTitleInput" placeholder="VD: Phom dáng Áo ngũ thân truyền thống" />
+        </div>
+        <div class="field">
+          <label for="docEraSelect">Giai đoạn lịch sử áo dài</label>
+          <select id="docEraSelect"></select>
+        </div>
+        <div class="field full">
+          <label for="docDescInput">Mô tả tư liệu</label>
+          <textarea id="docDescInput" rows="2" placeholder="Nhập chất liệu, bối cảnh lịch sử, ý nghĩa hoặc ghi chú trình chiếu..."></textarea>
+        </div>
+      </div>
+
+      <div id="stagedArea">
+        <div class="saved-header">
+          <h3 style="font-size: 1.35rem;">Xem trước tư liệu chờ lưu (<span id="stagedCount">0</span>)</h3>
+          <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm" id="btnClearStaged">Xóa danh sách chờ</button>
+            <button type="button" class="btn btn-crimson" id="btnSaveMaterials">💾 LƯU TƯ LIỆU</button>
+          </div>
+        </div>
+        <div class="staged-grid" id="stagedGrid"></div>
+      </div>
+
+      <div class="saved-manager">
+        <div class="saved-header">
+          <div>
+            <h3>Tư liệu đã lưu trong triển lãm (<span id="savedCount">0</span>)</h3>
+            <p style="font-size:0.86rem; color:var(--muted);">Lưu trữ trực tiếp trên trình duyệt bằng IndexedDB — không mất khi tải lại trang.</p>
+          </div>
+          <select id="filterSavedEra" style="padding:0.55rem 0.9rem; border-radius:10px; border:1px solid rgba(110,18,27,0.25); background:var(--ivory); font-weight:600; color:var(--crimson-deep);">
+            <option value="all">Tất cả 6 giai đoạn</option>
+          </select>
+        </div>
+        <div class="saved-list" id="savedList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3A. BỘ SƯU TẬP HÌNH ẢNH -->
+  <section id="thu-vien-anh" class="exhibit-section">
+    <div class="section-head">
+      <div class="section-tag">Thư viện hình ảnh</div>
+      <h2>Bộ Sưu Tập Hình Ảnh Áo Dài</h2>
+      <p>Nhấn vào bất kỳ bức ảnh nào để mở chế độ xem kích thước lớn. Bao gồm ảnh tiêu biểu từng giai đoạn và ảnh do bạn tải lên.</p>
+    </div>
+
+    <div class="filter-bar" id="photoFilterBar"></div>
+    <div class="photo-grid" id="photoGalleryGrid"></div>
+  </section>
+
+  <!-- 3B. BỘ SƯU TẬP VIDEO -->
+  <section id="thu-vien-video" class="exhibit-section">
+    <div class="section-head">
+      <div class="section-tag">Thư viện video</div>
+      <h2>Bộ Sưu Tập Video Triển Lãm</h2>
+      <p>Có nút phát, tạm dừng trực tiếp trên từng khung hình và nút phóng to toàn khung để xem chi tiết chuyển động tà áo dài.</p>
+    </div>
+
+    <div class="filter-bar" id="videoFilterBar"></div>
+    <div class="video-grid" id="videoGalleryGrid"></div>
+  </section>
+
+  <!-- 5. HỌA TIẾT TRUYỀN THỐNG -->
+  <section id="hoa-tiets" class="exhibit-section">
+    <div class="section-head">
+      <div class="section-tag">Ngôn ngữ tạo hình cổ truyền</div>
+      <h2>Họa Tiết Truyền Thống Việt Nam</h2>
+      <p>Hoa sen thanh khiết, trống đồng Đông Sơn hào hùng, mây ngũ sắc cát tường và đường nét gấm vóc Việt Nam.</p>
+    </div>
+
+    <div class="motifs-grid" id="motifsGrid"></div>
+  </section>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-panel">
+      <div class="lightbox-top">
+        <h3 id="lightboxTitle">Chi tiết tư liệu</h3>
+        <button class="lightbox-close" id="lightboxClose" aria-label="Đóng">✕</button>
+      </div>
+      <div class="lightbox-media" id="lightboxMedia"></div>
+      <div class="lightbox-foot">
+        <div>
+          <div id="lightboxMeta" style="font-size:0.78rem; font-weight:700; color:var(--bronze); text-transform:uppercase;"></div>
+          <p id="lightboxDesc"></p>
+        </div>
+        <div id="lightboxExtraControls"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>ÁO DÀI VIỆT NAM – NÉT ĐẸP TRUYỀN THỐNG, SỨC SỐNG VƯỢT THỜI GIAN</h4>
+        <p>Triển lãm số lịch sử áo dài Việt Nam · Lưu trữ tư liệu ảnh &amp; video cục bộ bằng IndexedDB.</p>
+      </div>
+      <div>
+        <a href="#quan-ly-tu-lieu" class="btn btn-gold btn-sm">Quản lý tư liệu triển lãm</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. DỮ LIỆU 6 GIAI ĐOẠN LỊCH SỬ ÁO DÀI & HỌA TIẾT TRUYỀN THỐNG
+    // =========================================================================
+    const ERAS = [
+      {
+        id: "ao-giao-linh",
+        index: "Giai đoạn 01",
+        name: "Áo giao lĩnh",
+        period: "Thời cổ – sơ kỳ Trung đại",
+        desc: "Cổ phục có hai vạt áo giao nhau trước ngực, tay rộng, màu sắc trang nhã hoặc gấm vóc cung đình, đặt nền móng cho trang phục truyền thống Việt Nam.",
+        accent: "#7a141f",
+        secondary: "#e5c37e"
+      },
+      {
+        id: "ao-tu-than",
+        index: "Giai đoạn 02",
+        name: "Áo tứ thân",
+        period: "Thế kỷ XVII – đầu thế kỷ XX (Bắc Bộ)",
+        desc: "Gồm bốn tà (hai tà trước buộc thắt hoặc thả lửng, hai tà sau may ghép), thường kết hợp yếm đào, thắt lưng hoa lý, nón quai thao – đậm nét duyên dáng dân gian.",
+        accent: "#8e1c29",
+        secondary: "#f4cbd2"
+      },
+      {
+        id: "ao-ngu-than",
+        index: "Giai đoạn 03",
+        name: "Áo ngũ thân",
+        period: "Thế kỷ XVIII – đầu thế kỷ XX",
+        desc: "Cấu trúc năm tà mang ý nghĩa nhân luân và tứ thân cộng một tà con nhỏ phía trước; cổ đứng kín đáo, cài khuy bên sườn, dùng cho cả lễ nghi và đời sống.",
+        accent: "#5b0d15",
+        secondary: "#d8ad5c"
+      },
+      {
+        id: "lemur-le-pho",
+        index: "Giai đoạn 04",
+        name: "Áo dài Lemur và áo dài Lê Phổ",
+        period: "Thập niên 1930 – 1940",
+        desc: "Họa sĩ Cát Tường (Lemur) và họa sĩ Lê Phổ cách tân phom áo ngũ thân theo thẩm mỹ hiện đại: chiết eo, mở rộng tà, tạo đường cong thanh thoát và bảng màu tinh tế.",
+        accent: "#9b2230",
+        secondary: "#f8ebd2"
+      },
+      {
+        id: "ao-dai-raglan",
+        index: "Giai đoạn 05",
+        name: "Áo dài Raglan",
+        period: "Thập niên 1960 – 1970",
+        desc: "Đường may tay ráp nối chéo từ cổ xuống nách giúp triệt tiêu nếp nhăn ngang vai, ôm gọn bờ vai và giúp người mặc cử động linh hoạt, thoải mái.",
+        accent: "#6c131d",
+        secondary: "#e7c683"
+      },
+      {
+        id: "ao-dai-hien-dai",
+        index: "Giai đoạn 06",
+        name: "Áo dài hiện đại",
+        period: "Đương đại – Kỷ nguyên số",
+        desc: "Đa dạng chất liệu lụa tơ tằm, organza, linen, họa tiết thêu tay hoặc in kỹ thuật số, xuất hiện trên sàn diễn quốc tế, lễ hội văn hóa và đời sống sáng tạo trẻ.",
+        accent: "#4a0810",
+        secondary: "#e5c37e"
+      }
+    ];
+
+    const MOTIFS = [
+      {
+        id: "hoa-sen",
+        name: "Hoa Sen",
+        tag: "Quốc hoa · Thanh khiết",
+        desc: "Biểu tượng của sự thuần khiết, trí tuệ và sức vươn lên từ bùn lầy, thường hiện diện trên tà áo dài lụa, khăn vấn và gấm thêu.",
+        renderSvg: () => `
+          <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="160" cy="105" r="74" fill="none" stroke="#e5c37e" stroke-width="1.2" opacity="0.45"/>
+            <g transform="translate(160, 118)">
+              <path d="M-85 22 Q0 42 85 22" fill="none" stroke="#e5c37e" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M-65 34 Q0 50 65 34" fill="none" stroke="#c99b49" stroke-width="1.5" stroke-dasharray="4 4"/>
+              <ellipse cx="-48" cy="4" rx="13" ry="24" transform="rotate(-55 -48 4)" fill="#cf667b" stroke="#e5c37e" stroke-width="1.5"/>
+              <ellipse cx="48" cy="4" rx="13" ry="24" transform="rotate(55 48 4)" fill="#cf667b" stroke="#e5c37e" stroke-width="1.5"/>
+              <ellipse cx="-26" cy="-10" rx="14" ry="30" transform="rotate(-28 -26 -10)" fill="#e894a5" stroke="#e5c37e" stroke-width="1.5"/>
+              <ellipse cx="26" cy="-10" rx="14" ry="30" transform="rotate(28 26 -10)" fill="#e894a5" stroke="#e5c37e" stroke-width="1.5"/>
+              <ellipse cx="0" cy="-20" rx="15" ry="36" fill="#fae0e5" stroke="#e5c37e" stroke-width="1.8"/>
+              <circle cx="0" cy="-12" r="6" fill="#e5c37e"/>
+            </g>
+          </svg>`
+      },
+      {
+        id: "trong-dong",
+        name: "Trống Đồng",
+        tag: "Văn hóa Đông Sơn · Hào khí",
+        desc: "Mặt trời đa tia ở trung tâm, vòng chim lạc bay và họa tiết răng cưa hình học gợi cội nguồn văn minh sông Hồng trên trang phục lễ hội.",
+        renderSvg: () => `
+          <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(160, 100)">
+              <circle r="76" fill="none" stroke="#e5c37e" stroke-width="2.2"/>
+              <circle r="64" fill="none" stroke="#c99b49" stroke-width="1.4" stroke-dasharray="5 4"/>
+              <circle r="48" fill="none" stroke="#e5c37e" stroke-width="1.8"/>
+              <circle r="24" fill="#c99b49" opacity="0.25" stroke="#e5c37e" stroke-width="1.5"/>
+              <circle r="9" fill="#e5c37e"/>
+              ${Array.from({ length: 12 }, (_, i) => {
+                const angle = i * 30;
+                return `<line x1="0" y1="-11" x2="0" y2="-23" transform="rotate(${angle})" stroke="#f5dc9e" stroke-width="2" stroke-linecap="round"/>`;
+              }).join("")}
+              ${Array.from({ length: 8 }, (_, i) => {
+                const angle = i * 45 + 22;
+                return `<path d="M0 -54 L6 -48 L0 -51 L-6 -48 Z" transform="rotate(${angle})" fill="#e5c37e"/>`;
+              }).join("")}
+            </g>
+          </svg>`
+      },
+      {
+        id: "may-ngu-sac",
+        name: "Mây Ngũ Sắc",
+        tag: "Cát tường · Thanh thoát",
+        desc: "Những dải mây cuộn mềm mại nối liền nhau tượng trưng cho phúc khí, hòa hợp âm dương và nét uyển chuyển của tà áo khi bước đi.",
+        renderSvg: () => `
+          <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+            <path d="M35 125 C35 95, 75 90, 88 112 C102 82, 152 82, 165 112 C182 80, 238 82, 252 114 C272 102, 295 118, 285 138 L45 138 C36 138, 35 131, 35 125 Z" fill="rgba(229,195,126,0.18)" stroke="#e5c37e" stroke-width="2"/>
+            <path d="M55 76 C55 54, 86 52, 96 68 C108 46, 146 46, 156 68 C170 46, 212 48, 222 70 C238 62, 255 74, 248 88 L62 88 C55 88, 55 81, 55 76 Z" fill="rgba(248,200,208,0.16)" stroke="#f6c7cf" stroke-width="1.6"/>
+            <path d="M70 154 Q160 172 250 154" fill="none" stroke="#e5c37e" stroke-width="2" stroke-linecap="round"/>
+          </svg>`
+      },
+      {
+        id: "van-hoa-viet",
+        name: "Họa Tiết Văn Hóa Việt",
+        tag: "Di sản · Gấm vóc",
+        desc: "Sự hòa quyện giữa kỷ hà cổ, chữ thọ cách điệu và đường diềm lụa truyền thống tôn vinh bản sắc thủ công mỹ nghệ Việt Nam.",
+        renderSvg: () => `
+          <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+            <rect x="45" y="34" width="230" height="132" rx="14" fill="none" stroke="#e5c37e" stroke-width="1.8"/>
+            <rect x="55" y="44" width="210" height="112" rx="10" fill="none" stroke="#c99b49" stroke-width="1" stroke-dasharray="4 3"/>
+            <path d="M132 74 H188 V126 H132 V92 H170 V110 H148" fill="none" stroke="#f5dc9e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="85" cy="100" r="14" fill="none" stroke="#e5c37e" stroke-width="1.5"/>
+            <circle cx="235" cy="100" r="14" fill="none" stroke="#e5c37e" stroke-width="1.5"/>
+          </svg>`
+      }
+    ];
+
+    // Tạo SVG minh họa mặc định cho từng giai đoạn
+    function buildEraIllustrationSvg(era) {
+      return `
+        <svg viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${era.name}">
+          <defs>
+            <linearGradient id="bg_${era.id}" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="${era.accent}"/>
+              <stop offset="100%" stop-color="#290509"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="280" fill="url(#bg_${era.id})"/>
+          <circle cx="200" cy="135" r="95" fill="none" stroke="${era.secondary}" stroke-width="1.2" opacity="0.4"/>
+          <path d="M180 48 Q200 60 220 48 L232 76 L256 155 L238 162 L222 104 L232 245 L202 245 L200 175 L198 245 L168 245 L178 104 L162 162 L144 155 L168 76 Z" fill="${era.secondary}" opacity="0.9"/>
+          <path d="M180 48 Q200 58 220 48" fill="none" stroke="#fffdf9" stroke-width="2.4"/>
+          <text x="200" y="268" text-anchor="middle" fill="#fffdf9" font-size="13" font-family="Plus Jakarta Sans, sans-serif" opacity="0.88">${era.name}</text>
+        </svg>`;
+    }
+
+    // Tạo canvas video minh họa chuyển động thực tế để phát/tạm dừng ngay trong thư viện video mặc định
+    function createBuiltInVideoUrl(era) {
+      const canvas = document.createElement("canvas");
+      canvas.width = 480;
+      canvas.height = 270;
+      const ctx = canvas.getContext("2d");
+
+      let frame = 0;
+      function drawFrame() {
+        frame += 1;
+        const grad = ctx.createLinearGradient(0, 0, 480, 270);
+        grad.addColorStop(0, era.accent);
+        grad.addColorStop(1, "#2a0509");
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, 480, 270);
+
+        const wave = Math.sin(frame * 0.08) * 10;
+        ctx.strokeStyle = "rgba(229, 195, 126, 0.45)";
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(240, 125, 78 + wave * 0.35, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.fillStyle = "#e5c37e";
+        ctx.beginPath();
+        ctx.moveTo(226, 62);
+        ctx.lineTo(254, 62);
+        ctx.lineTo(274, 195 + wave);
+        ctx.lineTo(243, 195 - wave * 0.4);
+        ctx.lineTo(240, 130);
+        ctx.lineTo(237, 195 - wave * 0.4);
+        ctx.lineTo(206, 195 + wave);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.fillStyle = "#fffdf9";
+        ctx.font = "600 16px sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText(`Tư liệu chuyển động: ${era.name}`, 240, 238);
+      }
+
+      drawFrame();
+      if (typeof canvas.captureStream === "function") {
+        const stream = canvas.captureStream(24);
+        const mimeTypes = ["video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm"];
+        const supported = mimeTypes.find((m) => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(m));
+        if (supported && typeof MediaRecorder !== "undefined") {
+          const recorder = new MediaRecorder(stream, { mimeType: supported });
+          const chunks = [];
+          recorder.ondataavailable = (e) => {
+            if (e.data && e.data.size > 0) chunks.push(e.data);
+          };
+          const timer = setInterval(drawFrame, 42);
+          return new Promise((resolve) => {
+            recorder.onstop = () => {
+              clearInterval(timer);
+              const blob = new Blob(chunks, { type: supported });
+              resolve(URL.createObjectURL(blob));
+            };
+            recorder.start();
+            setTimeout(() => {
+              if (recorder.state !== "inactive") recorder.stop();
+            }, 1400);
+          });
+        }
+      }
+      return Promise.resolve(canvas.toDataURL("image/png"));
+    }
+
+    // =========================================================================
+    // 2. INDEXEDDB STORAGE ENGINE (LƯU ẢNH & VIDEO THỰC TẾ)
+    // =========================================================================
+    const DB_NAME = "AoDaiHeritageDB_v1";
+    const STORE_NAME = "materials";
+
+    function openMaterialsDB() {
+      return new Promise((resolve, reject) => {
+        const req = indexedDB.open(DB_NAME, 1);
+        req.onupgradeneeded = (event) => {
+          const db = event.target.result;
+          if (!db.objectStoreNames.contains(STORE_NAME)) {
+            const store = db.createObjectStore(STORE_NAME, { keyPath: "id" });
+            store.createIndex("eraId", "eraId", { unique: false });
+            store.createIndex("mediaType", "mediaType", { unique: false });
+            store.createIndex("createdAt", "createdAt", { unique: false });
+          }
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function dbGetAllMaterials() {
+      const db = await openMaterialsDB();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_NAME, "readonly");
+        const store = tx.objectStore(STORE_NAME);
+        const req = store.getAll();
+        req.onsuccess = () => {
+          const rows = (req.result || []).sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+          resolve(rows);
+        };
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function dbPutMaterial(record) {
+      const db = await openMaterialsDB();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_NAME, "readwrite");
+        const store = tx.objectStore(STORE_NAME);
+        const req = store.put(record);
+        req.onsuccess = () => resolve(record);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function dbDeleteMaterial(id) {
+      const db = await openMaterialsDB();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_NAME, "readwrite");
+        const store = tx.objectStore(STORE_NAME);
+        const req = store.delete(id);
+        req.onsuccess = () => resolve(true);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    // =========================================================================
+    // 3. TRẠNG THÁI ỨNG DỤNG & TIỆN ÍCH
+    // =========================================================================
+    const ALLOWED_IMAGE_TYPES = ["image/jpeg", "image/png", "image/webp"];
+    const ALLOWED_VIDEO_TYPES = ["video/mp4", "video/webm"];
+
+    let savedMaterials = [];
+    let stagedItems = []; // { tempId, file, blob, mediaType, previewUrl, docCode, title, desc, eraId }
+    let activeEraFilter = "all";
+    let photoFilter = "all";
+    let videoFilter = "all";
+    let replacingMaterialId = null;
+    let builtInVideoUrls = {};
+    const activeObjectUrls = new Set();
+
+    function trackUrl(url) {
+      if (url && url.startsWith("blob:")) activeObjectUrls.add(url);
+      return url;
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => el.classList.remove("show"), 3400);
+    }
+
+    function getEraById(id) {
+      return ERAS.find((e) => e.id === id) || ERAS[0];
+    }
+
+    function detectMediaType(file) {
+      const name = (file.name || "").toLowerCase();
+      if (ALLOWED_IMAGE_TYPES.includes(file.type) || /\.(jpe?g|png|webp)$/.test(name)) {
+        return "image";
+      }
+      if (ALLOWED_VIDEO_TYPES.includes(file.type) || /\.(mp4|webm)$/.test(name)) {
+        return "video";
+      }
+      return null;
+    }
+
+    function setProgress(percent, label) {
+      const box = document.getElementById("progressBox");
+      const fill = document.getElementById("progressFill");
+      const pctEl = document.getElementById("progressPercent");
+      const lblEl = document.getElementById("progressLabel");
+      box.classList.add("active");
+      const clamped = Math.max(0, Math.min(100, Math.round(percent)));
+      fill.style.width = `${clamped}%`;
+      pctEl.textContent = `${clamped}%`;
+      if (label) lblEl.textContent = label;
+    }
+
+    function hideProgressDelayed() {
+      setTimeout(() => {
+        document.getElementById("progressBox").classList.remove("active");
+        document.getElementById("progressFill").style.width = "0%";
+      }, 900);
+    }
+
+    // =========================================================================
+    // 4. RENDER GIAO DIỆN (6 GIAI ĐOẠN, BỘ SƯU TẬP ẢNH, VIDEO, HỌA TIẾT)
+    // =========================================================================
+    function populateEraSelects() {
+      const docEraSelect = document.getElementById("docEraSelect");
+      const filterSavedEra = document.getElementById("filterSavedEra");
+
+      docEraSelect.innerHTML = ERAS.map(
+        (e) => `<option value="${e.id}">${e.index}: ${e.name}</option>`
+      ).join("");
+
+      filterSavedEra.innerHTML =
+        `<option value="all">Tất cả 6 giai đoạn</option>` +
+        ERAS.map((e) => `<option value="${e.id}">${e.index}: ${e.name}</option>`).join("");
+    }
+
+    function renderEraPills() {
+      const container = document.getElementById("eraPills");
+      container.innerHTML =
+        `<button type="button" class="era-pill ${activeEraFilter === "all" ? "active" : ""}" data-era="all">Tất cả (6 giai đoạn)</button>` +
+        ERAS.map(
+          (e) => `<button type="button" class="era-pill ${activeEraFilter === e.id ? "active" : ""}" data-era="${e.id}">${e.name}</button>`
+        ).join("");
+
+      container.querySelectorAll(".era-pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeEraFilter = btn.dataset.era;
+          renderEraPills();
+          renderEras();
+        });
+      });
+    }
+
+    function renderEras() {
+      const grid = document.getElementById("eraGrid");
+      const visibleEras =
+        activeEraFilter === "all" ? ERAS : ERAS.filter((e) => e.id === activeEraFilter);
+
+      grid.innerHTML = visibleEras
+        .map((era) => {
+          const eraItems = savedMaterials.filter((m) => m.eraId === era.id);
+          const customImg = eraItems.find((m) => m.mediaType === "image");
+          const customVid = eraItems.find((m) => m.mediaType === "video");
+
+          const imgHtml = customImg
+            ? `<img src="${trackUrl(URL.createObjectURL(customImg.blob))}" alt="${escapeAttr(customImg.title)}" onclick="openLightboxById('${customImg.id}')">`
+            : `<div onclick="openDefaultEraPhoto('${era.id}')" style="cursor:pointer;">${buildEraIllustrationSvg(era)}</div>`;
+
+          const vidSrc = customVid ? trackUrl(URL.createObjectURL(customVid.blob)) : builtInVideoUrls[era.id];
+          const vidHtml = vidSrc
+            ? `<video src="${vidSrc}" controls preload="metadata" playsinline></video>`
+            : `<div style="height:185px; display:grid; place-items:center; color:#e5c37e; font-size:0.85rem;">Đang khởi tạo video...</div>`;
+
+          return `
+            <article class="glass-card era-card" id="era-${era.id}">
+              <div class="era-top">
+                <div>
+                  <div class="era-period">${era.period}</div>
+                  <h3>${era.name}</h3>
+                </div>
+                <span class="era-index">${era.index}</span>
+              </div>
+              <p class="era-desc">${era.desc}</p>
+              <div class="era-media-split">
+                <div class="media-slot">
+                  <span class="media-slot-label">${customImg ? "Ảnh tư liệu" : "Ảnh minh họa"}</span>
+                  ${imgHtml}
+                </div>
+                <div class="media-slot">
+                  <span class="media-slot-label">${customVid ? "Video tư liệu" : "Video minh họa"}</span>
+                  ${vidHtml}
+                </div>
+              </div>
+              <div class="era-extra-count">
+                <span>Tư liệu đã tải cho giai đoạn này: <strong>${eraItems.length}</strong> tệp</span>
+                <a href="#quan-ly-tu-lieu" onclick="selectEraForUpload('${era.id}')" style="color:var(--crimson); font-weight:700; text-decoration:underline;">+ Thêm tư liệu giai đoạn này</a>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    function renderFilterBar(containerId, currentValue, onSelect) {
+      const bar = document.getElementById(containerId);
+      bar.innerHTML =
+        `<button type="button" class="filter-btn ${currentValue === "all" ? "active" : ""}" data-val="all">Tất cả</button>` +
+        ERAS.map(
+          (e) => `<button type="button" class="filter-btn ${currentValue === e.id ? "active" : ""}" data-val="${e.id}">${e.name}</button>`
+        ).join("");
+
+      bar.querySelectorAll(".filter-btn").forEach((b) => {
+        b.addEventListener("click", () => onSelect(b.dataset.val));
+      });
+    }
+
+    function renderPhotoGallery() {
+      renderFilterBar("photoFilterBar", photoFilter, (val) => {
+        photoFilter = val;
+        renderPhotoGallery();
+      });
+
+      const grid = document.getElementById("photoGalleryGrid");
+      const uploadedPhotos = savedMaterials.filter(
+        (m) => m.mediaType === "image" && (photoFilter === "all" || m.eraId === photoFilter)
+      );
+
+      const defaultEras =
+        photoFilter === "all" ? ERAS : ERAS.filter((e) => e.id === photoFilter);
+
+      const uploadedCards = uploadedPhotos.map((item) => {
+        const era = getEraById(item.eraId);
+        const url = trackUrl(URL.createObjectURL(item.blob));
+        return `
+          <article class="gallery-photo-card" onclick="openLightboxById('${item.id}')">
+            <div class="gallery-photo-media">
+              <img src="${url}" alt="${escapeAttr(item.title)}" loading="lazy">
+            </div>
+            <div class="gallery-photo-info">
+              <div class="tag">${era.name} · Tải lên</div>
+              <h4>${escapeHtml(item.title || item.docCode || "Tư liệu ảnh")}</h4>
+              <p>${escapeHtml(item.desc || item.docCode || "")}</p>
+            </div>
+          </article>
+        `;
+      });
+
+      const defaultCards = defaultEras.map((era) => `
+        <article class="gallery-photo-card" onclick="openDefaultEraPhoto('${era.id}')">
+          <div class="gallery-photo-media">
+            ${buildEraIllustrationSvg(era)}
+          </div>
+          <div class="gallery-photo-info">
+            <div class="tag">${era.index} · ${era.name}</div>
+            <h4>Khung hình ${era.name}</h4>
+            <p>${escapeHtml(era.period)} — Nhấn để xem kích thước lớn.</p>
+          </div>
+        </article>
+      `);
+
+      grid.innerHTML = [...uploadedCards, ...defaultCards].join("");
+    }
+
+    function renderVideoGallery() {
+      renderFilterBar("videoFilterBar", videoFilter, (val) => {
+        videoFilter = val;
+        renderVideoGallery();
+      });
+
+      const grid = document.getElementById("videoGalleryGrid");
+      const uploadedVideos = savedMaterials.filter(
+        (m) => m.mediaType === "video" && (videoFilter === "all" || m.eraId === videoFilter)
+      );
+      const defaultEras =
+        videoFilter === "all" ? ERAS : ERAS.filter((e) => e.id === videoFilter);
+
+      const cards = [];
+
+      uploadedVideos.forEach((item, idx) => {
+        const era = getEraById(item.eraId);
+        const url = trackUrl(URL.createObjectURL(item.blob));
+        const vidId = `vid_up_${idx}_${item.id}`;
+        cards.push(`
+          <article class="glass-card video-card">
+            <div class="video-stage">
+              <video id="${vidId}" src="${url}" preload="metadata" playsinline></video>
+            </div>
+            <div>
+              <div style="font-size:0.75rem; font-weight:700; color:var(--bronze); text-transform:uppercase;">${era.name} · Video tư liệu</div>
+              <h4 style="font-size:1.35rem; color:var(--crimson-deep);">${escapeHtml(item.title || item.docCode || "Video tư liệu")}</h4>
+              <p style="font-size:0.85rem; color:var(--muted);">${escapeHtml(item.desc || "")}</p>
+            </div>
+            <div class="video-controls-bar">
+              <div style="display:flex; gap:0.4rem;">
+                <button type="button" class="btn btn-crimson btn-sm" onclick="toggleVideoPlay('${vidId}', this)">▶ Phát</button>
+                <button type="button" class="btn btn-outline btn-sm" onclick="pauseVideo('${vidId}')">⏸ Tạm dừng</button>
+              </div>
+              <button type="button" class="btn btn-gold btn-sm" onclick="openLightboxById('${item.id}')">⛶ Xem lớn</button>
+            </div>
+          </article>
+        `);
+      });
+
+      defaultEras.forEach((era, idx) => {
+        const src = builtInVideoUrls[era.id];
+        const vidId = `vid_def_${idx}_${era.id}`;
+        cards.push(`
+          <article class="glass-card video-card">
+            <div class="video-stage">
+              ${src ? `<video id="${vidId}" src="${src}" loop playsinline></video>` : buildEraIllustrationSvg(era)}
+            </div>
+            <div>
+              <div style="font-size:0.75rem; font-weight:700; color:var(--bronze); text-transform:uppercase;">${era.index} · ${era.name}</div>
+              <h4 style="font-size:1.35rem; color:var(--crimson-deep);">Video minh họa – ${era.name}</h4>
+              <p style="font-size:0.85rem; color:var(--muted);">${era.period}</p>
+            </div>
+            <div class="video-controls-bar">
+              <div style="display:flex; gap:0.4rem;">
+                <button type="button" class="btn btn-crimson btn-sm" onclick="toggleVideoPlay('${vidId}', this)">▶ Phát</button>
+                <button type="button" class="btn btn-outline btn-sm" onclick="pauseVideo('${vidId}')">⏸ Tạm dừng</button>
+              </div>
+              <button type="button" class="btn btn-gold btn-sm" onclick="openDefaultEraVideo('${era.id}')">⛶ Xem lớn</button>
+            </div>
+          </article>
+        `);
+      });
+
+      grid.innerHTML = cards.join("");
+    }
+
+    function renderMotifs() {
+      const grid = document.getElementById("motifsGrid");
+      grid.innerHTML = MOTIFS.map(
+        (m) => `
+          <article class="glass-card motif-card" onclick="openMotifLightbox('${m.id}')">
+            <div class="motif-art">${m.renderSvg()}</div>
+            <div style="font-size:0.75rem; font-weight:700; color:var(--bronze); text-transform:uppercase;">${m.tag}</div>
+            <h3>${m.name}</h3>
+            <p>${m.desc}</p>
+          </article>
+        `
+      ).join("");
+    }
+
+    function renderSavedMaterialsManager() {
+      const filterVal = document.getElementById("filterSavedEra").value;
+      const listEl = document.getElementById("savedList");
+      const countEl = document.getElementById("savedCount");
+      countEl.textContent = savedMaterials.length;
+
+      const filtered =
+        filterVal === "all"
+          ? savedMaterials
+          : savedMaterials.filter((m) => m.eraId === filterVal);
+
+      if (!filtered.length) {
+        listEl.innerHTML = `
+          <div style="grid-column: 1 / -1; padding: 1.5rem; text-align:center; background:var(--ivory); border-radius:14px; border:1px dashed rgba(140,98,35,0.4); color:var(--muted);">
+            Chưa có tư liệu nào được lưu trong mục này. Hãy nhấn <strong>TẢI HÌNH ẢNH LÊN</strong> hoặc <strong>TẢI VIDEO LÊN</strong> để thêm tư liệu vào triển lãm.
+          </div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered
+        .map((item) => {
+          const era = getEraById(item.eraId);
+          const url = trackUrl(URL.createObjectURL(item.blob));
+          const mediaTag =
+            item.mediaType === "video"
+              ? `<video src="${url}" preload="metadata" muted></video>`
+              : `<img src="${url}" alt="${escapeAttr(item.title)}">`;
+
+          return `
+            <article class="saved-card">
+              <div class="saved-thumb" onclick="openLightboxById('${item.id}')">
+                <span class="badge-type">${item.mediaType === "video" ? "Video" : "Hình ảnh"}</span>
+                ${mediaTag}
+              </div>
+              <div class="saved-body">
+                <div class="saved-era">${era.index}: ${era.name}</div>
+                <div class="saved-title">${escapeHtml(item.title || "Chưa đặt tiêu đề")}</div>
+                <div class="saved-doc-name">Tên tư liệu: ${escapeHtml(item.docCode || item.fileName || "—")}</div>
+                <div class="saved-desc">${escapeHtml(item.desc || "Không có mô tả chi tiết.")}</div>
+                <div class="saved-actions">
+                  <button type="button" class="btn btn-outline btn-sm" onclick="openLightboxById('${item.id}')">Xem</button>
+                  <button type="button" class="btn btn-gold btn-sm" onclick="triggerReplaceMaterial('${item.id}')">Thay thế</button>
+                  <button type="button" class="btn btn-danger btn-sm" onclick="removeMaterial('${item.id}')">Xóa</button>
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    function renderStagedList() {
+      const grid = document.getElementById("stagedGrid");
+      const countEl = document.getElementById("stagedCount");
+      countEl.textContent = stagedItems.length;
+
+      if (!stagedItems.length) {
+        grid.innerHTML = `<p style="grid-column:1/-1; font-size:0.88rem; color:var(--muted);">Chưa có tệp nào trong danh sách chờ lưu.</p>`;
+        return;
+      }
+
+      grid.innerHTML = stagedItems
+        .map((item) => {
+          const era = getEraById(item.eraId);
+          const previewHtml =
+            item.mediaType === "video"
+              ? `<video src="${item.previewUrl}" controls muted playsinline></video>`
+              : `<img src="${item.previewUrl}" alt="${escapeAttr(item.title)}">`;
+
+          return `
+            <div class="staged-item">
+              <div class="staged-preview">${previewHtml}</div>
+              <div class="staged-name">${escapeHtml(item.file.name)}</div>
+              <div class="staged-sub">Loại: ${item.mediaType === "video" ? "Video" : "Ảnh"} · Giai đoạn: <strong>${era.name}</strong></div>
+              <input type="text" value="${escapeAttr(item.title)}" placeholder="Tiêu đề riêng cho tệp này" onchange="updateStagedTitle('${item.tempId}', this.value)" style="padding:0.42rem 0.6rem; border-radius:8px; border:1px solid rgba(110,18,27,0.2); font-size:0.82rem;">
+              <button type="button" class="btn btn-danger btn-sm" onclick="removeStagedItem('${item.tempId}')">Bỏ tệp này</button>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    // =========================================================================
+    // 5. XỬ LÝ TẢI LÊN, TIẾN TRÌNH, LƯU INDEXEDDB, THAY THẾ & XÓA
+    // =========================================================================
+    async function handleIncomingFiles(fileList, forcedType = null) {
+      const files = Array.from(fileList || []);
+      if (!files.length) return;
+
+      const defaultCode = document.getElementById("docCodeInput").value.trim();
+      const defaultTitle = document.getElementById("docTitleInput").value.trim();
+      const defaultDesc = document.getElementById("docDescInput").value.trim();
+      const defaultEra = document.getElementById("docEraSelect").value || ERAS[0].id;
+
+      let addedCount = 0;
+
+      for (let i = 0; i < files.length; i++) {
+        const file = files[i];
+        const pct = ((i + 0.5) / files.length) * 100;
+        setProgress(pct, `Đang đọc tệp ${i + 1}/${files.length}: ${file.name}`);
+
+        const mediaType = detectMediaType(file);
+        if (!mediaType || (forcedType && mediaType !== forcedType)) {
+          showToast(
+            forcedType === "image"
+              ? `Tệp "${file.name}" không phải định dạng ảnh JPG, JPEG, PNG, WEBP.`
+              : forcedType === "video"
+              ? `Tệp "${file.name}" không phải định dạng video MP4, WEBM.`
+              : `Định dạng tệp "${file.name}" chưa được hỗ trợ.`
+          );
+          continue;
+        }
+
+        // Đọc Blob vào bộ nhớ để đảm bảo ổn định trên mọi trình duyệt
+        const arrayBuf = await file.arrayBuffer();
+        const blob = new Blob([arrayBuf], { type: file.type || (mediaType === "video" ? "video/mp4" : "image/jpeg") });
+        const previewUrl = trackUrl(URL.createObjectURL(blob));
+        const cleanBaseName = file.name.replace(/\.[^.]+$/, "");
+
+        stagedItems.push({
+          tempId: "tmp_" + Date.now() + "_" + Math.random().toString(36).slice(2, 8),
+          file,
+          blob,
+          mediaType,
+          previewUrl,
+          docCode: defaultCode || cleanBaseName,
+          title: files.length === 1 && defaultTitle ? defaultTitle : cleanBaseName,
+          desc: defaultDesc,
+          eraId: defaultEra
+        });
+        addedCount++;
+      }
+
+      setProgress(100, `Hoàn tất chuẩn bị ${addedCount} tệp xem trước.`);
+      hideProgressDelayed();
+      renderStagedList();
+
+      if (addedCount > 0) {
+        showToast(`Đã thêm ${addedCount} tệp vào khu vực xem trước. Nhấn "LƯU TƯ LIỆU" để lưu vào triển lãm.`);
+      }
+    }
+
+    function updateStagedTitle(tempId, value) {
+      const item = stagedItems.find((x) => x.tempId === tempId);
+      if (item) item.title = value;
+    }
+
+    function removeStagedItem(tempId) {
+      stagedItems = stagedItems.filter((x) => x.tempId !== tempId);
+      renderStagedList();
+    }
+
+    async function saveStagedMaterials() {
+      if (!stagedItems.length) {
+        showToast("Vui lòng chọn ít nhất một hình ảnh hoặc video trước khi lưu.");
+        return;
+      }
+
+      const globalCode = document.getElementById("docCodeInput").value.trim();
+      const globalTitle = document.getElementById("docTitleInput").value.trim();
+      const globalDesc = document.getElementById("docDescInput").value.trim();
+      const selectedEra = document.getElementById("docEraSelect").value || ERAS[0].id;
+
+      const total = stagedItems.length;
+      for (let i = 0; i < total; i++) {
+        const s = stagedItems[i];
+        setProgress(((i + 0.6) / total) * 100, `Đang lưu vào IndexedDB (${i + 1}/${total}): ${s.file.name}`);
+
+        const record = {
+          id: "mat_" + Date.now() + "_" + i + "_" + Math.random().toString(36).slice(2, 7),
+          docCode: globalCode || s.docCode || s.file.name,
+          title: (total === 1 && globalTitle) ? globalTitle : (s.title || s.file.name),
+          desc: globalDesc || s.desc || "",
+          eraId: selectedEra || s.eraId,
+          mediaType: s.mediaType,
+          fileName: s.file.name,
+          mimeType: s.blob.type,
+          blob: s.blob,
+          createdAt: Date.now() + i
+        };
+
+        await dbPutMaterial(record);
+      }
+
+      setProgress(100, `Đã lưu thành công ${total} tư liệu vào triển lãm!`);
+      hideProgressDelayed();
+
+      stagedItems = [];
+      renderStagedList();
+      await refreshAllViews();
+      showToast(`Đã lưu ${total} tư liệu vào IndexedDB và cập nhật triển lãm!`);
+    }
+
+    function triggerReplaceMaterial(id) {
+      replacingMaterialId = id;
+      const input = document.getElementById("replaceFileInput");
+      input.value = "";
+      input.click();
+    }
+
+    async function handleReplaceFileSelected(event) {
+      const file = event.target.files && event.target.files[0];
+      const targetId = replacingMaterialId;
+      replacingMaterialId = null;
+      if (!file || !targetId) return;
+
+      const existing = savedMaterials.find((m) => m.id === targetId);
+      if (!existing) return;
+
+      const mediaType = detectMediaType(file);
+      if (!mediaType) {
+        showToast("Định dạng tệp thay thế không hợp lệ (chỉ hỗ trợ JPG, JPEG, PNG, WEBP, MP4, WEBM).");
+        return;
+      }
+
+      setProgress(45, `Đang thay thế tư liệu bằng "${file.name}"...`);
+      const buf = await file.arrayBuffer();
+      const blob = new Blob([buf], { type: file.type || (mediaType === "video" ? "video/mp4" : "image/jpeg") });
+
+      const updated = {
+        ...existing,
+        mediaType,
+        fileName: file.name,
+        mimeType: blob.type,
+        blob,
+        updatedAt: Date.now()
+      };
+
+      await dbPutMaterial(updated);
+      setProgress(100, "Đã cập nhật tệp thay thế trên IndexedDB!");
+      hideProgressDelayed();
+      await refreshAllViews();
+      showToast(`Đã thay thế tư liệu bằng "${file.name}".`);
+    }
+
+    async function removeMaterial(id) {
+      await dbDeleteMaterial(id);
+      await refreshAllViews();
+      showToast("Đã xóa tư liệu khỏi triển lãm.");
+    }
+
+    async function refreshAllViews() {
+      savedMaterials = await dbGetAllMaterials();
+      renderEraPills();
+      renderEras();
+      renderPhotoGallery();
+      renderVideoGallery();
+      renderSavedMaterialsManager();
+    }
+
+    // =========================================================================
+    // 6. ĐIỀU KHIỂN VIDEO & LIGHTBOX XEM KÍCH THƯỚC LỚN
+    // =========================================================================
+    function toggleVideoPlay(videoId, btnEl) {
+      const vid = document.getElementById(videoId);
+      if (!vid) return;
+      if (vid.paused) {
+        vid.play().catch(() => {});
+        if (btnEl) btnEl.textContent = "⏸ Đang phát";
+      } else {
+        vid.pause();
+        if (btnEl) btnEl.textContent = "▶ Phát";
+      }
+    }
+
+    function pauseVideo(videoId) {
+      const vid = document.getElementById(videoId);
+      if (!vid) return;
+      vid.pause();
+    }
+
+    function openLightbox({ title, meta, desc, contentHtml }) {
+      document.getElementById("lightboxTitle").textContent = title || "Chi tiết tư liệu";
+      document.getElementById("lightboxMeta").textContent = meta || "";
+      document.getElementById("lightboxDesc").textContent = desc || "";
+      document.getElementById("lightboxMedia").innerHTML = contentHtml;
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function openLightboxById(id) {
+      const item = savedMaterials.find((m) => m.id === id);
+      if (!item) return;
+      const era = getEraById(item.eraId);
+      const url = trackUrl(URL.createObjectURL(item.blob));
+      const mediaHtml =
+        item.mediaType === "video"
+          ? `<video src="${url}" controls autoplay playsinline></video>`
+          : `<img src="${url}" alt="${escapeAttr(item.title)}">`;
+
+      openLightbox({
+        title: item.title || item.docCode || "Tư liệu triển lãm",
+        meta: `${era.index}: ${era.name} · Mã: ${item.docCode || item.fileName}`,
+        desc: item.desc || "",
+        contentHtml: mediaHtml
+      });
+    }
+
+    function openDefaultEraPhoto(eraId) {
+      const era = getEraById(eraId);
+      openLightbox({
+        title: `${era.name} – Minh họa triển lãm`,
+        meta: `${era.index} · ${era.period}`,
+        desc: era.desc,
+        contentHtml: buildEraIllustrationSvg(era)
+      });
+    }
+
+    function openDefaultEraVideo(eraId) {
+      const era = getEraById(eraId);
+      const src = builtInVideoUrls[era.id];
+      openLightbox({
+        title: `Video minh họa – ${era.name}`,
+        meta: `${era.index} · ${era.period}`,
+        desc: era.desc,
+        contentHtml: src ? `<video src="${src}" controls autoplay loop playsinline></video>` : buildEraIllustrationSvg(era)
+      });
+    }
+
+    function openMotifLightbox(motifId) {
+      const m = MOTIFS.find((x) => x.id === motifId);
+      if (!m) return;
+      openLightbox({
+        title: `Họa tiết truyền thống: ${m.name}`,
+        meta: m.tag,
+        desc: m.desc,
+        contentHtml: m.renderSvg()
+      });
+    }
+
+    function selectEraForUpload(eraId) {
+      const sel = document.getElementById("docEraSelect");
+      sel.value = eraId;
+      stagedItems.forEach((item) => {
+        item.eraId = eraId;
+      });
+      renderStagedList();
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function escapeAttr(str) {
+      return escapeHtml(str).replace(/'/g, "&#39;");
+    }
+
+    // =========================================================================
+    // 7. KHỞI TẠO SỰ KIỆN & TẢI DỮ LIỆU KHI MỞ TRANG
+    // =========================================================================
+    document.addEventListener("DOMContentLoaded", async () => {
+      populateEraSelects();
+      renderMotifs();
+      renderStagedList();
+
+      // Khởi tạo video mẫu cho 6 giai đoạn
+      for (const era of ERAS) {
+        builtInVideoUrls[era.id] = await createBuiltInVideoUrl(era);
+      }
+
+      await refreshAllViews();
+
+      // Nút chọn ảnh & video
+      const imgInput = document.getElementById("imageFileInput");
+      const vidInput = document.getElementById("videoFileInput");
+      const repInput = document.getElementById("replaceFileInput");
+
+      document.getElementById("btnPickImages").addEventListener("click", () => {
+        imgInput.value = "";
+        imgInput.click();
+      });
+
+      document.getElementById("btnPickVideos").addEventListener("click", () => {
+        vidInput.value = "";
+        vidInput.click();
+      });
+
+      imgInput.addEventListener("change", (e) => handleIncomingFiles(e.target.files, "image"));
+      vidInput.addEventListener("change", (e) => handleIncomingFiles(e.target.files, "video"));
+      repInput.addEventListener("change", handleReplaceFileSelected);
+
+      // Kéo thả tệp
+      const dz = document.getElementById("dropzone");
+      ["dragenter", "dragover"].forEach((evt) => {
+        dz.addEventListener(evt, (e) => {
+          e.preventDefault();
+          dz.classList.add("dragover");
+        });
+      });
+      ["dragleave", "drop"].forEach((evt) => {
+        dz.addEventListener(evt, (e) => {
+          e.preventDefault();
+          dz.classList.remove("dragover");
+        });
+      });
+      dz.addEventListener("drop", (e) => {
+        const dt = e.dataTransfer;
+        if (dt && dt.files && dt.files.length) {
+          handleIncomingFiles(dt.files, null);
+        }
+      });
+
+      // Đồng bộ chọn giai đoạn với danh sách chờ
+      document.getElementById("docEraSelect").addEventListener("change", (e) => {
+        stagedItems.forEach((it) => {
+          it.eraId = e.target.value;
+        });
+        renderStagedList();
+      });
+
+      document.getElementById("btnClearStaged").addEventListener("click", () => {
+        stagedItems = [];
+        renderStagedList();
+        showToast("Đã xóa danh sách tệp chờ lưu.");
+      });
+
+      document.getElementById("btnSaveMaterials").addEventListener("click", saveStagedMaterials);
+
+      document.getElementById("filterSavedEra").addEventListener("change", renderSavedMaterialsManager);
+
+      // Đóng Lightbox
+      const lb = document.getElementById("lightbox");
+      document.getElementById("lightboxClose").addEventListener("click", () => {
+        lb.classList.remove("open");
+        document.getElementById("lightboxMedia").innerHTML = "";
+      });
+      lb.addEventListener("click", (e) => {
+        if (e.target === lb) {
+          lb.classList.remove("open");
+          document.getElementById("lightboxMedia").innerHTML = "";
+        }
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && lb.classList.contains("open")) {
+          lb.classList.remove("open");
+          document.getElementById("lightboxMedia").innerHTML = "";
+        }
+      });
+
+      // Mobile menu
+      const menuToggle = document.getElementById("menuToggle");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+      menuToggle.addEventListener("click", () => {
+        mobileDrawer.classList.toggle("open");
+      });
+      mobileDrawer.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", () => mobileDrawer.classList.remove("open"));
+      });
+    });
+  </script>
+</body>
+</html>
